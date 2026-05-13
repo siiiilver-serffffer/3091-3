@@ -65,11 +65,13 @@
             // 
             // tasksListBox
             // 
+            tasksListBox.Font = new Font("Segoe UI", 9F, FontStyle.Regular, GraphicsUnit.Point, 204);
             tasksListBox.FormattingEnabled = true;
-            tasksListBox.Location = new Point(44, 44);
+            tasksListBox.Location = new Point(20, 30);
             tasksListBox.Name = "tasksListBox";
-            tasksListBox.Size = new Size(175, 94);
+            tasksListBox.Size = new Size(300, 244);
             tasksListBox.TabIndex = 3;
+            tasksListBox.SelectedIndexChanged += tasksListBox_SelectedIndexChanged;
             // 
             // descriptionTextBox
             // 
@@ -77,20 +79,21 @@
             descriptionTextBox.Name = "descriptionTextBox";
             descriptionTextBox.Size = new Size(135, 23);
             descriptionTextBox.TabIndex = 4;
-       
             // 
             // MainForm
             // 
             AutoScaleDimensions = new SizeF(7F, 15F);
             AutoScaleMode = AutoScaleMode.Font;
-            ClientSize = new Size(800, 450);
+            ClientSize = new Size(434, 361);
             Controls.Add(descriptionTextBox);
             Controls.Add(tasksListBox);
             Controls.Add(addButton);
             Controls.Add(removeButton);
             Controls.Add(toggleButton);
+            FormBorderStyle = FormBorderStyle.FixedSingle;
             Name = "MainForm";
-            Text = "Form1";
+            StartPosition = FormStartPosition.CenterScreen;
+            Text = "Управление задачами";
             ResumeLayout(false);
             PerformLayout();
         }
